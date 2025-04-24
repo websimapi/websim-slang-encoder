@@ -1,5 +1,3 @@
-import { chat } from "@neutralinojs/lib"; // Assuming websim is aliased or globally available
-
 const messageInput = document.getElementById('message-input');
 const slangButton = document.getElementById('slang-button');
 const slangOutput = document.getElementById('slang-output');
@@ -39,4 +37,3 @@ slangButton.addEventListener('click', async () => {
         outputContainer.style.borderColor = '#dc3545'; // Indicate error
     }
 });
-
